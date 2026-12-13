@@ -1,6 +1,12 @@
 {
- "saved": "2026-12-13T12:00:40",
+ "saved": "2026-12-13T13:00:55",
  "equity": 48764.99999999999,
  "wait_new": false,
+ "hard": {
+  "id": null,
+  "level": null,
+  "n": 0,
+  "stp": null
+ },
  "pos": null
 }
